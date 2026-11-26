@@ -1,0 +1,72 @@
+{
+  "id": "./",
+  "name": "Tiếng Nga mỗi ngày: Nghe, Nói, Đọc, Viết",
+  "short_name": "Tiếng Nga",
+  "description": "Luyện 4 kỹ năng tiếng Nga theo lộ trình A0 đến A2: nghe hội thoại, chấm phát âm, đọc có tra từ, viết có bảng tra ngữ pháp, ôn thẻ mỗi ngày.",
+  "lang": "vi",
+  "dir": "ltr",
+  "start_url": "./#homnay",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#16304F",
+  "theme_color": "#523523",
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Ôn thẻ",
+      "short_name": "Ôn thẻ",
+      "url": "./#sotay",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Luyện nói",
+      "short_name": "Nói",
+      "url": "./#noi",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Luyện nghe",
+      "short_name": "Nghe",
+      "url": "./#nghe",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}
